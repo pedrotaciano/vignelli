@@ -9,8 +9,10 @@ Uma skill de design para agentes (Claude Code, Codex, Cursor, omp e outros), bas
 ## Instalar
 
 ```bash
-npx skills add pedrotaciano/vignelli
+npx skills add orbi-edu/vignelli
 ```
+
+O repositório da `orbi-edu` é interno: o git precisa estar logado numa conta da org (`gh auth login`). Fora da Orbi, a cópia pública é `pedrotaciano/vignelli`.
 
 Ou copie `skills/vignelli/` para a pasta de skills do seu agente (`~/.claude/skills/`, `~/.agents/skills/`).
 
